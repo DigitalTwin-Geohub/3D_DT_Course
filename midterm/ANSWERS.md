@@ -207,6 +207,7 @@ Attached in figure section
 !\[System architecture: consumed sources, processing, storage, analysis, provided services and user interface](figures/architecture.png)
 
 *Figure 2 – Architecture.*
+midterm/figures 
 
 **Services consumed:** PDOK OGC API – Features (BAG, BGT, CBS 100 m, NWB), PDOK WCS/ATOM (AHN), WMS/WCS of the stress-test layers, 3DBAG download/API (CityJSON), KNMI Open Data API, NDW open data (DATEX II), Overpass API (OSM).
 
@@ -233,7 +234,8 @@ Attached in figure section
 
 ### 4.1 UI mockup
 
-!\[UI mock-up of the Achterhoek hospital-access flood twin with scenario controls, 3D view, KPI cards, hospital status, critical roads, event-mode rainfall curve and export buttons](figures/ui\_mockup.png)
+!\[UI mock-up of the Achterhoek hospital-access flood twin with scenario controls, 3D view, KPI cards, hospital status, critical roads, event-mode rainfall curve and export buttons](figures/ui\_mockup.png) 
+midterm/figures
 
 *Figure 3 – UI mock-up (example values only, not results). Left: scenario and layer controls; centre: 3D view; right: indicators, hospital status and roads to keep open; bottom: event mode (KNMI + NDW) and export/share.*
 
