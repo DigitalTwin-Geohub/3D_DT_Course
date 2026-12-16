@@ -1,8 +1,8 @@
 # 3D Modelling for City Digital Twins – Student Submission
 
-**Student name:** _your name_
-**Student number:** _your number_
-**Area of interest / case study:** _short title_
+**Student name:** Emmanuel Adu Boateng
+**Student number:** s3589587
+**Area of interest / case study:** Urban Greenspace Redevelopment
 
 ## How to use this repository
 
