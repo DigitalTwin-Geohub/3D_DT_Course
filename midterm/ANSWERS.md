@@ -206,7 +206,7 @@ Attached in figure section
 
 !\[System architecture: consumed sources, processing, storage, analysis, provided services and user interface](figures/architecture.png)
 
-*Figure 2 – Architecture (source:* [*`figures/architecture.svg`*](figures/architecture.svg)*).*
+*Figure 2 – Architecture.*
 
 **Services consumed:** PDOK OGC API – Features (BAG, BGT, CBS 100 m, NWB), PDOK WCS/ATOM (AHN), WMS/WCS of the stress-test layers, 3DBAG download/API (CityJSON), KNMI Open Data API, NDW open data (DATEX II), Overpass API (OSM).
 
